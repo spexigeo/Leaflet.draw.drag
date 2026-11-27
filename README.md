@@ -1,3 +1,5 @@
+> **Archived Nov 2026.** No longer maintained. Unarchive in GitHub if needed.
+
 # Leaflet.Draw.Drag
 
 [![npm version](https://badge.fury.io/js/leaflet-draw-drag.svg)](https://badge.fury.io/js/leaflet-draw-drag)
